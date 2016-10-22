@@ -1,0 +1,1 @@
+[http://bermuda.toastmastersclubs.org](http://bermuda.toastmastersclubs.org)
